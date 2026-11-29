@@ -8,5 +8,5 @@ You can find the option in edit tab of Google Colab
 
 
 
-in Qwen file we are using -> https://huggingface.co/JonathanColetti/Qwen3.8-27B-Uncensored-GGUF
+in Qwen file we are using -> [AI Model](https://huggingface.co/JonathanColetti/Qwen3.8-27B-Uncensored-GGUF)
 
