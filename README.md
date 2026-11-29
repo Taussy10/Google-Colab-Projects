@@ -7,3 +7,5 @@ You can find the option in edit tab of Google Colab
 
 in Qwen file we are using -> https://huggingface.co/JonathanColetti/Qwen3.8-27B-Uncensored-GGUF
 
+Notes: https://app.notion.com/p/GC-41f1cd817c2380cdbe98eb1e071a8cdd
+
