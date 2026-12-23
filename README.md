@@ -1,5 +1,4 @@
 ﻿# Google Colab Projects
-[Checkout this ](https://github.com/NeuralFalconYT/Qwen3-TTS-Colab)
 
 [Notes](https://app.notion.com/p/GC-41f1cd817c2380cdbe98eb1e071a8cdd)
 
